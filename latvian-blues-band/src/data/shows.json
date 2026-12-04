@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "venue": "Chur Streaming Hall",
-    "city": "Chur",
-    "country": "Switzerland",
-    "ticketUrl": "https://bluesclubchur.clubdesk.com/willkommen?fbclid=IwY2xjawR9RXdleHRuA2FlbQIxMABicmlkETFOYWhTMmNoN3lBeDR3UUlzc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHkBPWksKSpK-i1Tl5dluf-q79kJwciMp4XXkqSFtp7ZcWgxZS9_-Offd3QSk_aem__LLqL0_o3J9bD11fgXePyw",
-    "description": "Chur Streaming Hall"
-  },
-  {
-    "date": "2026-11-06",
-    "venue": "",
-    "city": "Saarbrücken",
-    "country": "Germany",
-    "ticketUrl": "",
-    "description": "Saarbrücken Festival"
-  },
-  {
-    "date": "2026-11-07",
-    "venue": "",
-    "city": "Hamburg",
-    "country": "Germany",
-    "ticketUrl": "https://sasel-haus.de/veranstaltungen/",
-    "description": "Sasel-Haus"
-  },
-  {
-    "date": "2026-11-14",
-    "venue": "Domu Kultury Oskard",
-    "city": "Konin",
-    "country": "Poland",
-    "ticketUrl": "https://ckis-konin.bilety24.pl/wydarzenie/?id=165286",
-    "description": "31. International Blues Festival Bluesonalia"
-  },
-  {
-    "date": "2026-12-04",
-    "venue": "",
-    "city": "Ķegums",
-    "country": "Latvia",
-    "ticketUrl": "",
-    "description": "Christmas All star Blues"
-  },
-  {
     "date": "2026-12-05",
     "venue": "",
     "city": "Vilnius",
@@ -48,11 +8,115 @@
     "description": "Private party"
   },
   {
+    "date": "2027-01-22",
+    "venue": "Bangerts",
+    "city": "Kuldīga",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": "LBB trio"
+  },
+  {
+    "date": "2027-01-29",
+    "venue": "Divas upes",
+    "city": "Koknese",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": "LBB duo"
+  },
+  {
+    "date": "2027-02-04",
+    "venue": "Restaurant 'Viedi'",
+    "city": "Jelgava",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": "LBB trio"
+  },
+  {
+    "date": "2027-02-05",
+    "venue": "IndieJnis",
+    "city": "Suntaži",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": "LBB trio"
+  },
+  {
     "date": "2027-02-10",
     "venue": "VEF Culture Palace",
     "city": "Riga",
     "country": "Latvia",
     "ticketUrl": "https://www.bilesuparadize.lv/lv/event/171116",
     "description": "Jānis 'Bux' Bukovskis Birthday Blues Festival"
+  },
+  {
+    "date": "2027-03-06",
+    "venue": "",
+    "city": "Tallinn",
+    "country": "Estonia",
+    "ticketUrl": "",
+    "description": "LBB trio"
+  },
+  {
+    "date": "2027-03-19",
+    "venue": "",
+    "city": "Horsens",
+    "country": "Denmark",
+    "ticketUrl": "",
+    "description": ""
+  },
+  {
+    "date": "2027-03-20",
+    "venue": "Kulturhuset Rampelys",
+    "city": "Silkeborg",
+    "country": "Denmark",
+    "ticketUrl": "",
+    "description": ""
+  },
+  {
+    "date": "2027-03-27",
+    "venue": "Lejasciems kulture house",
+    "city": "Lejasciems",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": "Festus Birthday Mini Festival"
+  },
+  {
+    "date": "2027-04-15",
+    "venue": "Blue Note Dresden",
+    "city": "Dresden",
+    "country": "Germany",
+    "ticketUrl": "",
+    "description": ""
+  },
+  {
+    "date": "2027-04-16",
+    "venue": "Jazz Cellar",
+    "city": "Vilnius",
+    "country": "Lithuania",
+    "ticketUrl": "",
+    "description": ""
+  },
+  {
+    "date": "2027-04-17",
+    "venue": "Jazz Cellar",
+    "city": "Vilnius",
+    "country": "Lithuania",
+    "ticketUrl": "",
+    "description": ""
+  },
+  {
+    "date": "2027-05-07",
+    "venue": "Koncertkupols",
+    "city": "jaunjelgava",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": ""
+  },
+  {
+    "date": "2027-06-12",
+    "venue": "Ropaži open-air stage",
+    "city": "Ropaži",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": ""
   }
 ]
