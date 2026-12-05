@@ -118,5 +118,53 @@
     "country": "Latvia",
     "ticketUrl": "",
     "description": ""
+  },
+  {
+    "date": "2027-07-25",
+    "venue": "",
+    "city": "Dreieich",
+    "country": "Germany",
+    "ticketUrl": "",
+    "description": ""
+  },
+  {
+    "date": "2027-07-28",
+    "venue": "",
+    "city": "",
+    "country": "Denmark",
+    "ticketUrl": "",
+    "description": ""
+  },
+  {
+    "date": "2027-07-29",
+    "venue": "",
+    "city": "Løgstør",
+    "country": "Denmark",
+    "ticketUrl": "Kanal Jazz Festival",
+    "description": ""
+  },
+  {
+    "date": "2027-07-30",
+    "venue": "",
+    "city": "Løgstør",
+    "country": "Denmark",
+    "ticketUrl": "Kanal Jazz Festival",
+    "description": ""
+  },
+  {
+    "date": "2027-08-21",
+    "venue": "Roja open-air stage",
+    "city": "Roja",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": "Rojas Blūza Svētki"
+  },
+  {
+    "date": "2027-11-05",
+    "venue": "VEF Culture Palace",
+    "city": "Riga",
+    "country": "Latvia",
+    "ticketUrl": "",
+    "description": "This is the Mans world"
   }
 ]
