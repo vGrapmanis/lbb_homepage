@@ -6,15 +6,17 @@ interface Props {
   spotifyUrl?: string;
   deezerUrl?: string;
   youtubeUrl?: string;
+  amazonUrl?: string;
 }
 
-const { title, year, cover, spotifyUrl, deezerUrl, youtubeUrl } = Astro.props;
+const { title, year, cover, spotifyUrl, deezerUrl, youtubeUrl, amazonUrl } = Astro.props;
 
 const links = [
   spotifyUrl && { href: spotifyUrl, label: 'Spotify', icon: 'spotify' },
   deezerUrl  && { href: deezerUrl,  label: 'Deezer',  icon: 'deezer'  },
   youtubeUrl && { href: youtubeUrl, label: 'YouTube', icon: 'youtube' },
-].filter(Boolean) as { href: string; label: string; icon: string }[];
+  amazonUrl  && { href: amazonUrl,  label: 'Amazon Music', shortLabel: 'Amazon', icon: 'amazon' },
+].filter(Boolean) as { href: string; label: string; shortLabel?: string; icon: string }[];
 ---
 
 <article class="disc-card">
@@ -64,7 +66,15 @@ const links = [
               {link.icon === 'youtube' && (
                 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
               )}
-              {link.label}
+              {link.icon === 'amazon' && (
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14V4l9-1.5v10"/><circle cx="7" cy="14" r="2" fill="currentColor"/><circle cx="16" cy="12.5" r="2" fill="currentColor"/><path d="M3 19c5 3 13 3 18 0"/><path d="M18.5 17.5l2.5 1.5-1 2.7"/></svg>
+              )}
+              {link.shortLabel ? (
+                <>
+                  <span class="disc-link-label-full">{link.label}</span>
+                  <span class="disc-link-label-short">{link.shortLabel}</span>
+                </>
+              ) : link.label}
             </a>
           </li>
         ))}
@@ -210,6 +220,8 @@ const links = [
 
   .disc-link svg { flex-shrink: 0; }
 
+  .disc-link-label-short { display: none; }
+
   @media (hover: hover) {
     .disc-link:hover {
       color: var(--color-accent);
@@ -241,6 +253,9 @@ const links = [
       width: 12px;
       height: 12px;
     }
+
+    .disc-link-label-full { display: none; }
+    .disc-link-label-short { display: inline; }
   }
 
   /* Wide layout: year + title + streaming buttons all on one line */
